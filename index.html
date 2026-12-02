@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sai Chintala | Data Center Diagnostics and DevOps</title>
-<meta name="description" content="Diagnostics technician and DevOps engineer in Cincinnati, OH. Server and rack testing, root cause analysis, Linux, CI/CD, Kubernetes and Terraform.">
+<title>Sai Mahesh Chintala | Data Center Diagnostics and DevOps</title>
+<meta name="description" content="Diagnostics technician and DevOps engineer in Cincinnati, OH. AI/ML server and rack debug, PCIe and firmware bring-up, root cause analysis, Linux, CI/CD, Kubernetes and Terraform.">
 <style>
 :root{--bg:#f2f5f7;--panel:#fff;--ink:#14262e;--muted:#4f646d;--line:#d3dde2;--accent:#0b6e7c;--accent-ink:#fff;--led:#d99a00}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1a1f;--panel:#162329;--ink:#e6eef1;--muted:#9bb0b8;--line:#28393f;--accent:#4cc3d3;--accent-ink:#06262b;--led:#f0b429}}
@@ -75,24 +75,24 @@ footer .btns{margin:14px 0 22px}
 <main class="wrap">
  <div class="hero">
   <div>
-   <h1>Sai Chintala</h1>
+   <h1>Sai Mahesh Chintala</h1>
    <p class="role">Data center diagnostics technician and DevOps engineer</p>
-   <p class="lead">I test and troubleshoot AI/ML, GPU and rack-based servers, track failures down to their root cause, and automate the checks with Python and Bash. On the DevOps side, I build CI/CD pipelines, containerized deployments and AWS infrastructure as code, and I keep Linux fleets healthy with monitoring and automation.</p>
+   <p class="lead">I debug AI/ML servers and rack-level network hardware on a live production floor, trace failures to the failing component, and automate repeat checks with Python and Bash. On the DevOps side, I build CI/CD pipelines, containerized deployments and AWS infrastructure as code, and I keep Linux fleets healthy with monitoring and automation.</p>
    <div class="btns">
     <a class="btn primary" href="Sai_Mahesh_Chintala_Diagnostics_Resume.pdf" download>Download resume: Diagnostics and data center (PDF)</a>
     <a class="btn ghost" href="Sai_Mahesh_Chintala_DevOps_Resume.pdf" download>Download resume: DevOps (PDF)</a>
    </div>
    <p class="meta">Cincinnati, OH. Open to relocation.</p>
   </div>
-  <img class="photo" src="photo.jpg" alt="Portrait of Sai Chintala" width="200" height="200" onerror="this.style.display='none'">
+  <img class="photo" src="photo.jpg" alt="Portrait of Sai Mahesh Chintala" width="200" height="200" onerror="this.style.display='none'">
  </div>
 
  <p class="cap">Data center and diagnostics, Jabil</p>
  <div class="rack" role="list" aria-label="Data center results at Jabil">
-  <div class="unit" role="listitem"><i class="led"></i><b>2&ndash;5</b><span>L11 racks built, tested and verified per week</span></div>
-  <div class="unit" role="listitem"><i class="led"></i><b>50+</b><span>FRU replacements per week at a 99% passing retest rate</span></div>
-  <div class="unit" role="listitem"><i class="led"></i><b>40+</b><span>tickets closed per week, 85% on first touch</span></div>
-  <div class="unit" role="listitem"><i class="led"></i><b>92%</b><span>fewer repeat failures after root cause analysis (5 Whys, CAPA)</span></div>
+  <div class="unit" role="listitem"><i class="led"></i><b>5,000+</b><span>server failures fixed in high-volume production</span></div>
+  <div class="unit" role="listitem"><i class="led"></i><b>~85%</b><span>debug accuracy across six server platforms</span></div>
+  <div class="unit" role="listitem"><i class="led"></i><b>L10&ndash;L12</b><span>server-level to rack-level debug: JBOGs, headnodes, data switches, switch sleds</span></div>
+  <div class="unit" role="listitem"><i class="led"></i><b>x8 &rarr; x16</b><span>PCIe lane-downgrade faults traced and fixed on JBOG and headnode hardware</span></div>
  </div>
 
  <p class="cap">DevOps and infrastructure, AGA IT Solutions and Jabil</p>
@@ -106,17 +106,19 @@ footer .btns{margin:14px 0 22px}
  <section id="experience">
   <h2>Experience</h2>
   <article class="job">
-   <header><h3>Diagnostics Technician</h3><span class="when">Jun 2026 &ndash; Present</span><span class="org">Jabil, Florence, KY. Enterprise server manufacturing.</span></header>
+   <header><h3>Diagnostics Technician</h3><span class="when">Jan 2026 &ndash; Present</span><span class="org">Jabil, Florence, KY. Enterprise server manufacturing.</span></header>
    <ul>
-    <li>Run system-level functional and integration tests on AI/ML, GPU-accelerated and rack-based server platforms, following structured test plans and iFactory workflows.</li>
-    <li>Build, cable and test 2&ndash;5 L11 racks per week. Each server is tested after assembly, and each rack again once it is populated. Copper and fiber links, top-of-rack switch, PDU, VLAN and management connections are confirmed before handoff.</li>
-    <li>Diagnose POST, PXE boot, PSTORE, BIOS and PCIe faults from error logs, using Dell iDRAC, HPE iLO and IPMI.</li>
-    <li>Perform root cause analysis with Linux CLI diagnostics, test-log analysis, 5 Whys and CAPA to find recurring failure patterns, cutting repeat failures by 92% and reducing production downtime.</li>
-    <li>Replace faulty DIMMs, drives, PSUs and NICs, and test returned NVIDIA B300, B200 and H200 GPUs to confirm whether each one works.</li>
-    <li>Isolate network drops with traceroute, ping and tcpdump, cutting average diagnosis time by 25%.</li>
+    <li>Fixed 5,000+ server failures at about 85% debug accuracy across Hanuman, Hopper, Bruno, Nanaka, Makalu and Ambrose server platforms, reducing downtime in high-volume production.</li>
+    <li>Tested and debugged Teton 2P/3P AI/ML systems at server level (L11: JBOGs, headnodes) and rack level (L12: data switches, console switch, switch sleds) on a live production floor.</li>
+    <li>Traced boot and startup failures through POST codes, boot logs and BMC event logs to pin down the faulty hardware or firmware. Cleared POST, PXE boot, PSTORE and Annapurna errors.</li>
+    <li>Found and fixed PCIe link-training and lane-downgrade problems (x16 dropping to x8) on JBOG and headnode hardware, using oscilloscopes, logic analyzers and Linux tools (dmesg, lspci, i2c-tools).</li>
+    <li>Replaced and verified GPUs, K2 cards, CPUs, NVMe/SSD drives, fans and power boards, confirming each fix against a known-good part.</li>
+    <li>Worked through BIOS and firmware bring-up issues over SPI, UART, JTAG and Ethernet. Did rack rework and preventive maintenance, and checked every repaired unit before it went back to the line.</li>
+    <li>Ran system testing and validation through iFactory workflows. Used test-log analysis, 5 Whys and CAPA to reach root cause and put corrective actions in place, improving production yield.</li>
+    <li>Performed individual server (L10) debug inspection across multiple server models, isolating faults to the failing component. Inspected motherboards and DIMMs for solder breaks and chip damage with microscope cameras and a digital meter, and logged findings for repair and retest.</li>
     <li>Administer 100+ Linux servers (Ubuntu, CentOS) over SSH at 99.9% uptime, with proactive log and port monitoring.</li>
-    <li>Maintain Python and Bash automation for network diagnostics and server connection checks, cutting manual troubleshooting time by 40% and standardizing team runbooks.</li>
-    <li>Log every diagnostic in ServiceNow: 98% SLA adherence and 30% fewer escalations to L3.</li>
+    <li>Maintain Python and Bash automation for diagnostics and server connection checks, cutting manual troubleshooting time by 40% and standardizing team runbooks.</li>
+    <li>Isolate network drops with traceroute, ping and tcpdump, cutting average diagnosis time by 25%.</li>
    </ul>
   </article>
   <article class="job">
@@ -138,9 +140,9 @@ footer .btns{margin:14px 0 22px}
  <section id="how" class="method">
   <h2>How I troubleshoot</h2>
   <div class="card">
-   <p><strong>Separate the layers first.</strong> I use test and log data to decide whether a fault is hardware, configuration or setup before touching anything.</p>
+   <p><strong>Separate the layers first.</strong> I read POST codes, boot logs and BMC event logs to decide whether a fault is hardware, firmware or setup before touching anything.</p>
    <p><strong>Ask why five times.</strong> The 5 Whys method gets past the failed part to the process that let it fail.</p>
-   <p><strong>Fix it so it stays fixed.</strong> I record corrective and preventive actions (CAPA) and turn repeat checks into scripts and runbooks, which is how repeat failures dropped by 92%.</p>
+   <p><strong>Fix it so it stays fixed.</strong> I record corrective and preventive actions (CAPA) and turn repeat checks into scripts and runbooks, which keeps the same failure from coming back.</p>
   </div>
  </section>
 
@@ -150,11 +152,11 @@ footer .btns{margin:14px 0 22px}
    <div class="card">
     <h3>Data center and hardware</h3>
     <dl>
-     <dt>Testing and RCA</dt><dd>Functional and integration testing, iFactory, 5 Whys, CAPA, test-log analysis</dd>
-     <dt>Install and cabling</dt><dd>Rack and stack, copper and fiber, PDUs, ToR switch and VLAN checks</dd>
-     <dt>Repair and debug</dt><dd>FRU replacement, GPU testing, PCIe, RAID, BIOS/UEFI, firmware</dd>
-     <dt>Out-of-band management</dt><dd>Dell iDRAC, HPE iLO, IPMI</dd>
-     <dt>Records</dt><dd>ServiceNow, inventory and RMA tracking</dd>
+     <dt>Testing and RCA</dt><dd>System testing and validation, iFactory, 5 Whys, CAPA, test-log analysis</dd>
+     <dt>Rack and network hardware</dt><dd>Rack rework and preventive maintenance, data switch, console switch and switch sled testing</dd>
+     <dt>Repair and debug</dt><dd>Component replacement, PCIe link training, BIOS/UEFI and firmware bring-up (SPI, UART, JTAG), oscilloscope and logic analyzer</dd>
+     <dt>Out-of-band management</dt><dd>BMC event logs, IPMI, iDRAC, iLO</dd>
+     <dt>Records</dt><dd>ServiceNow</dd>
     </dl>
    </div>
    <div class="card">
@@ -187,7 +189,7 @@ footer .btns{margin:14px 0 22px}
    <a class="btn primary" href="mailto:Saimaheshch12@gmail.com">Email Sai</a>
    <a class="btn ghost" href="https://linkedin.com/in/sai-chintala-71b587396">LinkedIn profile</a>
   </div>
-  <p>&copy; 2026 Sai Chintala</p>
+  <p>&copy; 2026 Sai Mahesh Chintala</p>
  </div>
 </footer>
 </body>
